@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.local_backup/
+data/
+outputs/
+*.py[cod]
+*.zip
+*.csv
+*.jsonl
+*.parquet
+*.npy
+*.npz
+*.safetensors
+!artifacts/replay.npz
+!artifacts/scores/*.npz
